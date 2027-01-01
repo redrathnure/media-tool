@@ -1,3 +1,4 @@
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 # Media Toolkit
 
 A tool for importing and managing media data from GoPro, photo cameras, camcoders, smartphones and other media devices. Contains features to automatize file name and Exif/metadata related routine.
